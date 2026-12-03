@@ -150,7 +150,7 @@ print(plan)
 ``
 <img width="538" height="65" alt="image" src="https://github.com/user-attachments/assets/ca3718ef-3e06-43e7-9e45-14f3b40e1617" />
 
-``````
+``
 
-# Please Prepare Solution or Definition For the method find_plan(initial_state, goal_state, actions)
-<h3>You Can use any of the searching Strategies for planning and executing a sequence of actions.<br> You can also look in to the Code given in the Repository.</h3>
+Result :
+Thus the program has bee executed successfully.
